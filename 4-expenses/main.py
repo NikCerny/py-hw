@@ -31,7 +31,7 @@ if len(kop_value) > 2:
     print("Некорректный формат суммы")
     exit()
 
-if not rub_value.isnumeric() or not kop_value.isnumeric():
+if not rub_value.isdecimal() or not kop_value.isdecimal():
     print("Некорректный формат суммы")
     exit()
 
