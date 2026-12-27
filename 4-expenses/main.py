@@ -36,7 +36,7 @@ def delete_expense(_expenses: list[float], _index: int) -> None:
 while True:
     print("1 Добавить расход")
     print("2 Показать все расходы")
-    print("3 Удалить расход по номеру")
+    print("3 Удалить расход по индексу")
     print("4 Вывести отчёт")
     print("5 Выход")
     user_choice = input("Введите опцию\n")
@@ -47,7 +47,7 @@ while True:
         case "2":
             print_all_expenses(expenses)
         case "3":
-            index = int(input("Введите индекс расхода\n"))
+            index = int(input("Введите индекс расхода (с нуля)\n"))
             delete_expense(expenses, index)
         case "4":
             print_report(expenses)
