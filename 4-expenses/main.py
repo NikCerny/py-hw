@@ -19,7 +19,7 @@ def print_report(_expenses: list[float]) -> None:
     print("Все расходы: ", end="")
     print_all_expenses(_expenses)
     print(f"Сумма всех расходов: {get_total(_expenses)}")
-    print(f"Средний расход: {get_average(_expenses)}")
+    print(f"Средний расход: {get_average(_expenses):.2f}")
     print("")
 
 
