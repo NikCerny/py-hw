@@ -7,4 +7,4 @@ books = {
 
 for key in books:
     print(key)
-print(set(books.values()))
+print(list(set(books.values())))
