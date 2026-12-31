@@ -19,7 +19,7 @@ def go_sort(_books: list[dict], sort_by: str):
 def print_result(_books: list[dict]):
     normalized = list(
         map(
-            lambda book: f"{book["book"].strip().capitalize()} — {book["author"]}",
+            lambda book: f"{book["book"].strip()} — {book["author"]}",
             _books,
         )
     )
