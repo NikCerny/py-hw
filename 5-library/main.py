@@ -19,18 +19,13 @@ def go_sort(_books: list[dict], sort_by: str):
 def print_result(_books: list[dict]):
     normalized = list(
         map(
-            lambda book: {
-                "Книга": book["book"].strip().capitalize(),
-                "Автор": book["author"],
-            },
+            lambda book: f"{book["book"].strip().capitalize()} — {book["author"]}",
             _books,
         )
     )
     print("Книга — Автор")
     for book in normalized:
-        for k in book.values():
-            print(f"{k}", end=" ")
-        print("")
+        print(book)
 
 
 if len(sys.argv) < 3:
